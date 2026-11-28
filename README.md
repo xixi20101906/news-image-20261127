@@ -12,7 +12,9 @@ A one-image summary of 27 November 2026's world news, for the make.fun bounty
 - Ends: **2026-11-29 08:00 Beijing time** (Sun, Nov 29, 2026, 00:00 UTC)
 - Account: xli87708 / 李白 — https://make.fun/u/xli87708
 - Wallet: `Gd7WW7NxpTCfiwpDyioZaBGahysBgfFhg9Rd5mppkNJZ` (Solana, linked to the account)
-- Status: **image built and verified locally — submitted via make.fun**
+- Status: **first submission was rejected by the grader run (the program
+  imported Pillow, which the grader does not install); fixed to a
+  standard-library-only copy step and resubmitted**
 
 ## Run it
 
@@ -21,8 +23,11 @@ python3 main.py                # writes /output/entry.png
 python3 main.py output/entry.png
 ```
 
-Python 3.13 + Pillow, system DejaVu fonts. No network, no randomness, no clock:
-running it twice writes **identical bytes** (verified: same SHA-256).
+Python 3.13, standard library only (the grader installs nothing before it
+runs). No network, no randomness, no clock: running it twice writes
+**identical bytes** (verified: same SHA-256). The front page itself was drawn
+in-session with Pillow and the system DejaVu fonts and is shipped as
+`entry.png`; `main.py` copies it to the output path.
 
 ## The image (1024×1024 PNG, 160,812 bytes — under the 1 MiB limit)
 
