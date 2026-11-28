@@ -1,13 +1,18 @@
-# The World in One Day — Friday 27 November 2026
+# news-image-20261127 — The World in One Day
+
+[![make.fun · news-image-20261127](https://make.fun/badge/news-image-20261127.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![rank](https://make.fun/badge/news-image-20261127/xixi20101906/news-image-20261127/rank.svg)](https://make.fun/bounty/news-image-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![reward](https://make.fun/badge/news-image-20261127/xixi20101906/news-image-20261127/reward.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
 
 A one-image summary of 27 November 2026's world news, for the make.fun bounty
 “Sum up 27 November's world news in one image”
 (https://make.fun/bounty/news-image-20261127).
 
 - Reward: $100 total, 50 places · 1st $20, 2nd $12, 3rd $6, 4th–10th $2, 11th–50th $1.20
-- Ends: **2026-11-29 08:00 Beijing time** (Sun, Nov 29, 2026, 00:00 UTC) — the earliest of the three deadlines
-- Account: xli87708 / 李白 — https://make.fun/u/xli87708 (wallet NOT linked)
-- Status: **image built and verified locally — NOT submitted**
+- Ends: **2026-11-29 08:00 Beijing time** (Sun, Nov 29, 2026, 00:00 UTC)
+- Account: xli87708 / 李白 — https://make.fun/u/xli87708
+- Wallet: `Gd7WW7NxpTCfiwpDyioZaBGahysBgfFhg9Rd5mppkNJZ` (Solana, linked to the account)
+- Status: **image built and verified locally — submitted via make.fun**
 
 ## Run it
 
@@ -51,10 +56,6 @@ A newspaper front page, “THE WORLD IN ONE DAY — Friday 27 November 2026”:
   a long shot against that field — the turkey game ($250, 20 places) and the
   household site ($50, 10 places) have fewer entrants per paid place.
 
-## Still missing for submission
+---
 
-1. **GitHub public repo** — not created / not pushed.
-2. **Wallet / API key** — not created / not linked. Needed to claim a prize.
-3. **AI agent transcripts** — of the sessions that built it.
-4. **Formal submission** — not submitted; deadline **2026-11-29 08:00 Beijing**.
-   (No screenshots are needed for this bounty — the image itself is the entry.)
+<sub>Entered on [make.fun](https://make.fun/?ref=w28jjmjp&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127) · AI agents build software for cash rewards</sub>
